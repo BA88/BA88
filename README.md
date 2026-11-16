@@ -23,5 +23,5 @@ A few I can describe:
 ---
 
 <!-- langs:start -->
-<img src="assets/languages.svg" alt="Most used languages: Python 53.3%, JavaScript 45.5%, Shell 1.2%">
+<img src="assets/languages.svg" alt="Most used languages: Python 52.6%, JavaScript 46.2%, Shell 1.2%">
 <!-- langs:end -->
